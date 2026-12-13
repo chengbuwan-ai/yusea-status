@@ -1,0 +1,1 @@
+{"description":"Tiny zero-dependency status page for Yusea's Altare machine","engines":{"node":">=18"},"main":"server.js","name":"yusea-status","private":true,"scripts":{"start":"node server.js"},"version":"0.1.0"}
